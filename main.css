@@ -1,0 +1,56 @@
+#main-title {
+    font-size: 48px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+p {
+    color: rgb(50, 50, 50);
+}
+
+.paragraph-one {
+    border: 2px solid lightgray;
+}
+
+.paragraph-two {
+    background-color: lightgray;
+}
+
+a {
+    color: orange;
+    text-decoration: none;
+}
+
+em {
+    background-color: #f7e4c8;
+    font-style: normal;
+    font-weight: bold;
+}
+
+ul {
+    background-color: #f7e4c8;
+    border: 2px solid darkgray;
+    border-radius: 8px;
+}
+
+h1,
+h2,
+p,
+a,
+em,
+li {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+/* body {
+    font-family: 'Courier New', Courier, monospace;
+    color: red;
+    border: 2px solid blue;
+}
+
+h1 {
+    border: inherit;
+} */
